@@ -177,28 +177,6 @@ Possible next steps include:
 - Add evaluation plots and a confusion matrix to the notebook.
 - Explore embeddings or transformer-based models for improved accuracy.
 
-## Upload to GitHub
-
-Check the repository status:
-
-```powershell
-git status
-```
-
-Stage the project files and commit:
-
-```powershell
-git add .
-git commit -m "Add text emotion detection project"
-```
-
-Push to GitHub:
-
-```powershell
-git push origin main
-```
-
-The `.gitignore` excludes Python caches, virtual environments, Jupyter checkpoints, IDE settings, environment variables, logs, and temporary files. The trained model and raw dataset remain tracked.
 
 ## Disclaimer
 
