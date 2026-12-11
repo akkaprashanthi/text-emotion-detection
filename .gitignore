@@ -1,0 +1,53 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution and packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+.secrets/
+
+# IDE and editor folders
+.vscode/
+.idea/
+*.code-workspace
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and local runtime files
+*.log
+streamlit-debug.log
+
+# OS metadata
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# TensorFlow and ML artifacts
+# Keep the trained emotion_model.keras and raw dataset tracked for this project.
+checkpoints/
+logs/
+
+# Do not ignore model or dataset files; app.py expects emotion_model.keras.
